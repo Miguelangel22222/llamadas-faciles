@@ -1,0 +1,13 @@
+{
+  "name": "llamadas-senal",
+  "version": "1.0.0",
+  "description": "Servidor de señal para llamadas WebRTC directas",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "socket.io": "^4.7.5"
+  }
+}

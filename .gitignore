@@ -1,0 +1,4 @@
+node_modules
+chat.json
+npm-debug.log
+.DS_Store
