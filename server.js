@@ -8,6 +8,7 @@ const app = express();
 const server = http.createServer(app);
 const io = new Server(server);
 
+app.get("/", (req, res) => res.redirect("/llamadasfacil.html"));
 app.use(express.static(path.join(__dirname, "..", "public")));
 
 const pares = new Map();
